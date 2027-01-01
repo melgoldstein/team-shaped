@@ -1,0 +1,3 @@
+agent-1: csync ds uri
+agent-2: rrsig soa tlsa
+agent-3: dnskey mx srv

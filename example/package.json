@@ -1,0 +1,46 @@
+{
+ "family": "dnsrecords",
+ "draw": 6,
+ "mode": "parallel",
+ "model": "sonnet",
+ "chart": [
+  [
+   "csync",
+   "ds",
+   "uri"
+  ],
+  [
+   "rrsig",
+   "soa",
+   "tlsa"
+  ],
+  [
+   "dnskey",
+   "mx",
+   "srv"
+  ]
+ ],
+ "agents": [
+  {
+   "model": "claude-sonnet-5-6",
+   "started": "2026-12-29T14:34:20+00:00",
+   "seconds": 86.0,
+   "output_tokens": 6996,
+   "task": "You are one of 3 programmers who write a small Python package together. All 3 work at the same moment, in the same folder. Your folder: <folder>\n\nRead SPEC.md in the folder first. It describes the package `dnsrecords` and its 9 modules. They belong into the folder `dnsrecords`.\n\nWho writes what:\n- Programmer 1: csync.py, ds.py, uri.py\n- Programmer 2: rrsig.py, soa.py, tlsa.py\n- Programmer 3: dnskey.py, mx.py, srv.py\n\nYou are programmer 1. Write your modules: csync.py, ds.py, uri.py. You may add other files to the package when you need them. You can read everything in the folder at any time. Do not change the modules of the others.\nPython 3.12 is there: run `./py file.py` in Bash inside the folder. Put files that you only need for a moment into `tmp`. When your modules work, stop, and answer with the names of the files that you wrote.\n\nWork only in your folder. Do not use the internet, a browser or a connected service."
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "started": "2026-12-29T14:34:20+00:00",
+   "seconds": 80.6,
+   "output_tokens": 7534,
+   "task": "You are one of 3 programmers who write a small Python package together. All 3 work at the same moment, in the same folder. Your folder: <folder>\n\nRead SPEC.md in the folder first. It describes the package `dnsrecords` and its 9 modules. They belong into the folder `dnsrecords`.\n\nWho writes what:\n- Programmer 1: csync.py, ds.py, uri.py\n- Programmer 2: rrsig.py, soa.py, tlsa.py\n- Programmer 3: dnskey.py, mx.py, srv.py\n\nYou are programmer 2. Write your modules: rrsig.py, soa.py, tlsa.py. You may add other files to the package when you need them. You can read everything in the folder at any time. Do not change the modules of the others.\nPython 3.12 is there: run `./py file.py` in Bash inside the folder. Put files that you only need for a moment into `tmp`. When your modules work, stop, and answer with the names of the files that you wrote.\n\nWork only in your folder. Do not use the internet, a browser or a connected service."
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "started": "2026-12-29T14:34:20+00:00",
+   "seconds": 86.2,
+   "output_tokens": 6418,
+   "task": "You are one of 3 programmers who write a small Python package together. All 3 work at the same moment, in the same folder. Your folder: <folder>\n\nRead SPEC.md in the folder first. It describes the package `dnsrecords` and its 9 modules. They belong into the folder `dnsrecords`.\n\nWho writes what:\n- Programmer 1: csync.py, ds.py, uri.py\n- Programmer 2: rrsig.py, soa.py, tlsa.py\n- Programmer 3: dnskey.py, mx.py, srv.py\n\nYou are programmer 3. Write your modules: dnskey.py, mx.py, srv.py. You may add other files to the package when you need them. You can read everything in the folder at any time. Do not change the modules of the others.\nPython 3.12 is there: run `./py file.py` in Bash inside the folder. Put files that you only need for a moment into `tmp`. When your modules work, stop, and answer with the names of the files that you wrote.\n\nWork only in your folder. Do not use the internet, a browser or a connected service."
+  }
+ ]
+}
