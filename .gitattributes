@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.bundle binary
+data/** linguist-generated
+example/** linguist-generated

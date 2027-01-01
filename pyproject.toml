@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "team-shaped"
+version = "1.0.0"
+description = "Does the code of a team of AI agents have the shape of the team? An experiment with lots."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.setuptools]
+packages = ["team_shaped"]
+package-data = { team_shaped = ["page.html"] }
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["example"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
