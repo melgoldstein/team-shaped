@@ -176,6 +176,6 @@ The way to compare code in pieces is described in Schleimer, Wilkerson and Aiken
 
 ## Tests
 
-`python -m unittest discover -s tests` runs 109 tests in one to two minutes, with up to 650 MB of memory. All pass on Windows 11 with Python 3.12 and 3.14, except one that needs Linux or macOS and is left out there. Linux: not tested yet.
+`python -m unittest discover -s tests` runs 109 tests in one to two minutes, with up to 650 MB of memory. GitHub runs them on Windows and Linux with Python 3.12 and 3.14, and all pass. One test needs Linux or macOS and is left out on Windows. macOS: not tested yet.
 
 Claude (Opus 5.6) wrote the code, the tests and this page. Mel Goldstein set the goal and the rules. MIT licence.
